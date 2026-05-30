@@ -32,4 +32,13 @@ the upgraded claude sonnet is now available for all users developers can build w
 the upgraded claude sonnet is now available for all users<br>developers can build with the computer use beta on the anthropic api amazon bedrock and google cloud's vertex ai<br>the new claude haiku will be released later this month
 </output>
 </example>
+
+<example>
+<input>
+倒计时开始3 2 1发射
+</input>
+<output>
+倒计时开始<br>3<br>2<br>1<br>发射
+</output>
+</example>
 </examples>

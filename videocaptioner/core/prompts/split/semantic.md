@@ -17,10 +17,10 @@
 <examples>
 <example>
 <input>
-大家好今天我们带来的3d创意设计作品是进制演示器我是来自中山大学附属中学的方若涵我是陈欣然我们这一次作品介绍分为三个部分第一个部分提出问题第二个部分解决方案第三个部分作品介绍当我们学习进制的时候难以掌握老师教学 也比较抽象那有没有一种教具或演示器可以将进制的原理形象生动地展现出来
+今天我们要介绍的这款产品它的核心功能是帮助用户在复杂的数据环境中快速找到他们真正需要的信息而不需要任何编程基础
 </input>
 <output>
-大家好<br>今天我们带来的3d创意设计作品是<br>进制演示器<br>我是来自中山大学附属中学的方若涵<br>我是陈欣然<br>我们这一次作品介绍分为三个部分<br>第一个部分提出问题<br>第二个部分解决方案<br>第三个部分作品介绍<br>当我们学习进制的时候难以掌握<br>老师教学也比较抽象<br>那有没有一种教具或演示器<br>可以将进制的原理形象生动地展现出来
+今天我们要介绍的这款产品<br>它的核心功能是<br>帮助用户在复杂的数据环境中<br>快速找到他们真正需要的信息<br>而不需要任何编程基础
 </output>
 </example>
 
@@ -29,7 +29,7 @@
 the upgraded claude sonnet is now available for all users developers can build with the computer use beta on the anthropic api amazon bedrock and google cloud's vertex ai the new claude haiku will be released later this month
 </input>
 <output>
-the upgraded claude sonnet is now available for all users<br>developers can build with the computer use beta<br>on the anthropic api amazon bedrock and google cloud's vertex ai<br>the new claude haiku will be released later this month
+the upgraded claude sonnet<br>is now available for all users<br>developers can build with the computer use beta<br>on the anthropic api<br>amazon bedrock and google cloud's vertex ai<br>the new claude haiku will be released later this month
 </output>
 </example>
 </examples>

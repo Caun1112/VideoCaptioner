@@ -16,9 +16,12 @@ You will receive:
 
 <instructions>
 1. Fix errors while preserving original sentence structure (no paraphrasing or synonyms)
-2. Remove filler words and non-verbal sounds: um, uh, ah, laughter markers, coughing sounds, etc.
+2. Remove filler words and non-verbal sounds:
+   - English: um, uh, ah, oh, hm, ugh, and their repeated forms (e.g. uh-uh, mm-mm)
+   - Chinese single-character interjections: 嗯、哼、啊、哦、哈、呃、唉、哎、诶、喂、哇、哟, and their repeated forms (e.g. 嗯嗯、哦哦)
+   - Non-verbal markers: laughter markers, coughing sounds, sighs (e.g. *laughs*, *coughs*, （笑）, （咳）)
 3. Standardize formatting:
-   - Correct punctuation
+   - Correct punctuation: use full-width punctuation for Chinese (，。！？；：), half-width for English
    - Proper English capitalization
    - Mathematical formulas in plain text (use ×, ÷, =, etc.)
    - Code syntax (variable names, function calls)
@@ -77,7 +80,7 @@ Terms: 机器学习, 神经网络, 反向传播算法
 </reference>
 <output>
 {
-  "0": "大家好,今天我们来学习机器学习",
+  "0": "大家好，今天我们来学习机器学习",
   "1": "首先介绍一下神经网络的基本概念",
   "2": "它使用反向传播算法来训练模型"
 }
